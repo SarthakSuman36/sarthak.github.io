@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url("low-poly-grid-haikei.svg");
+    background-repeat: repeat;
+    background-size: auto;
+    background-position: top left;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    background: rgba(255, 255, 255, 0.01);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 0.5rem 0;
+    height: 60px;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.navbar a {
+    position: relative;
+    top: 10px;
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 8px;
+    color: #140909;
+    background-color: rgb(172, 132, 32);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-weight: 300;
+}
+
+.portfolio_button {
+    display: flex;
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    font-family: poppins, sans-serif, Arial;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 8px;
+    font-weight: 300;
+    width: 250px;
+    height: 80px;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    margin-top: 8vh;
+}
+
+.navbar a:hover,
+.navbar a:focus,
+#intro .portfolio_button {
+    background-color: #4f8cff;
+    color: white;
+    box-shadow: 0 4px 12px rgba(79, 140, 255, 0.5);
+    outline: none;
+}
+
+main {
+    position: relative;
+    top: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#intro {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+}
+
+/* ... existing styles ... */
+
+#intro .img img {
+    max-width: 20vw;
+    width: 100%;
+    display: block;
+    border-radius: 40px;
+    border: 2px solid red;
+    opacity: 0.4;
+    margin-left: 10vw;
+
+}
+
+#intro .text {
+    width: 40%;
+}
+
+h1 {
+    font-size: 3rem;
+    font-family: poppins, sans-serif, Arial;
+    font-weight: 200;
+}
+
+p {
+    font-family: poppins, sans-serif, Arial;
+    font-weight: 200;
+}
+
+#skills {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 10vh;
+    font-family: poppins, sans-serif, Arial;
+}
+
+#skills li {
+    list-style-type: none;
+    font-size: 1.3rem;
+}
+
+#skills h2 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+#skills ul {
+    margin-bottom: 8vh;
+}
+
+#techstack {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 10vh;
+    font-family: poppins, sans-serif, Arial;
+    height: 450px;
+}
+
+#techstack h2 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+#techstack p {
+    width: 80%;
+}
+
+.techstack {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    gap: 20px;
+}
+
+.tech-item img {
+    width: 50px;
+    border-radius: 15px;
+    opacity: 0.8;
+}
+
+.tech-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#projects {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 10vh;
+    font-family: poppins, sans-serif, Arial;
+    padding-bottom: 6vh;
+}
+
+#projects h2 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+#projects .projects-row {
+    display: flex;
+    gap: 50px;
+}
+
+#projects img {
+    width: 25vw;
+}
+
+#about-me {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 10vh;
+    font-family: poppins, sans-serif, Arial;
+    padding-bottom: 6vh;
+}
+
+#about-me h2 {
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+#about-me p {
+    width: 80%;
+}
+
+#about-me li {
+    list-style-type: none;
+}
+
+#contact {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: rgb(182, 219, 252);
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-top: 10vh;
+    font-family: poppins, sans-serif, Arial;
+    padding: 2rem 0;
+}
+
+#contact a {
+    display: inline-block;
+    margin: 0.4rem 0;
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer {
+    color: navajowhite;
+}
